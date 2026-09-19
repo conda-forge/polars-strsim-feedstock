@@ -16,7 +16,7 @@ build:
     content:
       - python -m pip install . -vv
       - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
-  number: 1
+  number: 2
 
 requirements:
   build:
