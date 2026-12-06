@@ -1,6 +1,6 @@
 context:
   name: polars-strsim
-  version: "0.2.5"
+  version: "0.2.6"
 
 package:
   name: ${{ name|lower }}
@@ -9,14 +9,14 @@ package:
 source:
   # source distribution not published on pypi: see https://github.com/foxcroftjn/polars-strsim/issues/3
   url: https://github.com/foxcroftjn/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7e64e1153bb84dca22c0c09454d2630037d8f369d40b9f85642dcb99cf990967
+  sha256: e0bb9603cead527785a3be433b1c0d9682cc143cfdd5ada158163d4849aa9ef9
 
 build:
   script:
     content:
       - python -m pip install . -vv
       - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
-  number: 1
+  number: 0
 
 requirements:
   build:
